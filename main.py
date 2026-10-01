@@ -8,6 +8,8 @@ from tkinter import filedialog, messagebox, scrolledtext, ttk
 from config_loader import cargar_config
 from sgdea_automation import AutomatizacionSGDEA
 
+import utils.transport
+import utils.session
 BASE_DIR = Path(__file__).resolve().parent
 CONFIG_DEFAULT = BASE_DIR / "config.xlsx"
 
